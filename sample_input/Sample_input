@@ -1,0 +1,26 @@
+[
+  {
+    "team": "Team A",
+    "idea": "AI Chatbot",
+    "score": 85,
+    "uses_ai": true
+  },
+  {
+    "team": "Team B",
+    "idea": "Weather App",
+    "score": 45,
+    "uses_ai": false
+  },
+  {
+    "team": "Team C",
+    "idea": "Smart Attendance",
+    "score": 75,
+    "uses_ai": true
+  },
+  {
+    "team": "Team D",
+    "idea": "Online Library",
+    "score": 60,
+    "uses_ai": false
+  }
+]
