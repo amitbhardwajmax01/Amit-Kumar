@@ -1,36 +1,45 @@
-AI Project Idea Reviewer
+# Python Project Review Tool
 
-A Python-based tool for reviewing and analyzing project ideas using data processing and filtering.
+A Python project that reads project data from a JSON file,
+uses a mock API, filters projects, and saves useful results.
 
-Features
+## Features
+- Reads data from a JSON file.
+- Calls a mock API.
+- Filters projects with scores of 50 or above.
+- Saves results in results.json.
 
-- Stores multiple project records.
-- Filters projects based on their scores.
-- Reads input data from JSON.
-- Generates organized output.
-- Uses reusable Python functions.
+## Requirements
+- Python 3.8 or higher
+- No external Python packages required.
 
-Project Structure
+## Project Structure
 
-- "run_tool.py" – Main application.
-- "processor.py" – Data processing and filtering.
-- "requirements.txt" – Required packages.
-- "sample_input/projects.json" – Sample project data.
+- processor.py
+- mock_api.py
+- run_tool.py
+- requirements.txt
+- sample_input/projects.json
 
-Installation
+## How to Run
 
-Install dependencies:
-
-pip install -r requirements.txt
-
-Run the Project
+1. Clone this repository.
+2. Open the project folder.
+3. Run:
 
 python run_tool.py
 
-Output
+## Input
 
-Displays project teams, ideas, scores, and AI usage for projects scoring 50 or above.
+Sample project data is available in:
 
-Author
+sample_input/projects.json
 
-Python Project
+## Output
+
+The program displays the filtered projects
+and saves them in results.json.
+
+## Author
+
+Amit Kumar
